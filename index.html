@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Valley College</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --moss:#1c4a37; --pine:#0f2e22; --mist:#eef2ea; --paper:#fbfcf8;
+  --marigold:#e8a92c; --ink:#16231c; --muted:#56655c; --line:#d5ddd0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,252,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--moss)}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--moss)}
+@media(max-width:700px){nav{display:none}}
+
+/* hero */
+.hero{background:var(--moss);color:var(--mist);position:relative;overflow:hidden;padding:88px 0 0}
+.hero h1{font-size:clamp(2.6rem,7vw,5.2rem);max-width:12ch;color:#fff}
+.hero p{max-width:48ch;margin:22px 0 32px;font-size:1.1rem;color:#cfdcd0}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.primary{background:var(--marigold);color:var(--pine)}
+.btn.primary:hover{background:#f2b84a}
+.btn.ghost{border:1.5px solid #6f917f;color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.hills{display:block;width:100%;height:auto;margin-top:40px}
+
+/* sections */
+section{padding:84px 0}
+.intro{max-width:60ch;margin-bottom:44px}
+.intro h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:12px;color:var(--moss)}
+.intro p{color:var(--muted)}
+
+.programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:2px solid var(--moss)}
+.prog{padding:26px 24px 30px 0;border-bottom:1px solid var(--line)}
+.prog h3{font-size:1.35rem;margin-bottom:6px;color:var(--moss)}
+.prog .meta{font-size:.85rem;font-weight:600;color:#9a6c0c;margin-bottom:10px}
+.prog p{font-size:.95rem;color:var(--muted)}
+
+.about{background:var(--mist)}
+.about .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
+@media(max-width:800px){.about .grid{grid-template-columns:1fr;gap:32px}}
+.facts{list-style:none}
+.facts li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.facts li:first-child{border-top:1px solid var(--line)}
+.facts b{font-family:'Fraunces',serif;font-size:1.4rem;color:var(--moss)}
+.facts span{color:var(--muted);text-align:right;align-self:center}
+
+.dates{list-style:none;max-width:640px}
+.dates li{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.dates time{font-weight:600;color:var(--moss)}
+
+.contact{background:var(--pine);color:#cfdcd0}
+.contact h2{color:#fff}
+.contact .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;margin-top:30px}
+.contact h3{font-size:1.05rem;color:var(--marigold);margin-bottom:6px}
+.contact .note{margin-top:40px;padding-top:24px;border-top:1px solid #2f5a49;font-size:.95rem}
+footer{background:var(--pine);color:#8fa99a;padding:22px 0;font-size:.85rem;border-top:1px solid #1d4a38}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Green Valley College</a>
+    <nav aria-label="Main">
+      <a href="#programs">Programs</a>
+      <a href="#about">About</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Learn where the valley meets the future.</h1>
+      <p>Green Valley College offers undergraduate and postgraduate programs in a small-class, hands-on campus. Admissions for the next academic year are open.</p>
+      <div class="btns">
+        <a class="btn primary" href="#admissions">Apply for admission</a>
+        <a class="btn ghost" href="#programs">Browse programs</a>
+      </div>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120 C200 40 360 40 560 100 S980 170 1200 80 1380 60 1440 90 V220 H0Z" fill="#2a5e48"/>
+      <path d="M0 160 C220 100 420 110 640 150 S1040 200 1240 140 1380 130 1440 150 V220 H0Z" fill="#163d2d"/>
+      <path d="M0 200 C300 170 600 190 900 200 S1300 185 1440 195 V220 H0Z" fill="#fbfcf8"/>
+    </svg>
+  </div>
+
+  <section id="programs">
+    <div class="wrap">
+      <div class="intro">
+        <h2>Programs</h2>
+        <p>Choose a stream that fits where you want to go. Every program includes projects, internships and mentoring from faculty.</p>
+      </div>
+      <div class="programs">
+        <article class="prog"><h3>B.Sc. Computer Science</h3><div class="meta">3 years</div><p>Programming, data, networks and AI, with a final-year industry project.</p></article>
+        <article class="prog"><h3>B.Com. Honours</h3><div class="meta">3 years</div><p>Accounting, finance and taxation with live market and audit practice.</p></article>
+        <article class="prog"><h3>B.A. Humanities</h3><div class="meta">3 years</div><p>Economics, English, sociology and psychology in small seminar groups.</p></article>
+        <article class="prog"><h3>BBA</h3><div class="meta">3 years</div><p>Management, marketing and entrepreneurship with a startup incubation cell.</p></article>
+        <article class="prog"><h3>M.Sc. Data Science</h3><div class="meta">2 years</div><p>Machine learning, statistics and big data for working analysts and graduates.</p></article>
+        <article class="prog"><h3>MBA</h3><div class="meta">2 years</div><p>Finance, HR, operations and analytics with a placement-focused final year.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap grid">
+      <div>
+        <div class="intro" style="margin-bottom:0">
+          <h2>A campus built around students</h2>
+          <p>Green Valley College keeps classes small so every student is known by name. Our campus has a central library, computer and science labs, a sports ground, a cafeteria and quiet study spaces among the trees. Students run clubs in coding, debate, theatre, music and community service.</p>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><b>1:15</b><span>Faculty to student ratio</span></li>
+        <li><b>40+</b><span>Student clubs and societies</span></li>
+        <li><b>120</b><span>Recruiting partner companies</span></li>
+        <li><b>25 acres</b><span>Green campus</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="admissions">
+    <div class="wrap">
+      <div class="intro">
+        <h2>Admissions</h2>
+        <p>Applying takes four steps: fill the online form, upload your marksheets, attend the counselling session, and pay the first-semester fee. Not sure where to begin? Ask our assistant in the chat window at the bottom right.</p>
+      </div>
+      <ul class="dates">
+        <li><time>Applications open</time><span>Online form available on this site</span></li>
+        <li><time>Document check</time><span>Marksheets, ID proof and photograph</span></li>
+        <li><time>Counselling</time><span>Meet an advisor to confirm your program</span></li>
+        <li><time>Classes begin</time><span>Orientation week for new students</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2 style="font-size:clamp(1.9rem,4vw,2.6rem)">Contact us</h2>
+      <div class="grid">
+        <div><h3>Address</h3><p>Green Valley College<br>Replace with your campus address</p></div>
+        <div><h3>Phone</h3><p>Replace with your office number</p></div>
+        <div><h3>Email</h3><p>admissions@greenvalley.example</p></div>
+        <div><h3>Office hours</h3><p>Monday to Saturday<br>9:00 AM to 5:00 PM</p></div>
+      </div>
+      <p class="note">Questions about courses, fees or deadlines? Use the chat assistant at the bottom right of this page for an instant answer.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Green Valley College. All rights reserved.</div>
+</footer>
+
+<!-- Botpress chatbot: keep these two scripts at the end of the body, in this order -->
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/11/02/13/20261102135250-WSKDPH7P.js" defer></script>
+</body>
+</html>
